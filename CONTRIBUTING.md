@@ -47,7 +47,6 @@ Uma task só entra em **To do** quando tem:
 - [ ] **Critérios de aceite** em checklist: como sabemos que terminou
 - [ ] **Size** preenchido no quadro
 - [ ] **Priority** preenchido no quadro
-- [ ] **Milestone**, ou a milestone `Contínuo` para manutenção e rotina
 - [ ] **Sprint** = a sprint atual
 
 ### Tamanho (campo Size)
@@ -66,16 +65,7 @@ Uma task só entra em **To do** quando tem:
 - **P1**: compromisso da sprint.
 - **P2**: bom ter. Entra se sobrar tempo.
 
-## 5. Milestones e sprints
-
-- **Sprint** = o período: o que fazemos nestas 2 semanas.
-- **Milestone** = um objetivo de entrega, por exemplo "Mango Doc: atendimento ao cliente". Pode durar várias sprints e termina quando o objetivo é cumprido, não numa data.
-- **Data só quando existe compromisso de fora**: cliente, parceiro, evento ou pedido explícito da diretoria. Nos outros casos a milestone fica sem data, e o ritmo vem da sprint.
-- A ordem das milestones é a prioridade e é revista em toda planning.
-- Toda task tem milestone. Manutenção e rotina vão em `Contínuo`.
-- No máximo **3 a 5 milestones abertas por vez**. Mais que isso é sinal de foco espalhado.
-
-## 6. Branches, commits e PRs
+## 5. Branches, commits e PRs
 
 - Branch com o número da issue: `feat/123-avisos-email`, `fix/77-deps-vitest`.
 - O PR diz `Closes #123` para a issue fechar no merge e o card ir para Done.
@@ -83,7 +73,7 @@ Uma task só entra em **To do** quando tem:
 - **Pelo menos 1 aprovação** antes do merge. Ninguém aprova o próprio PR.
 - Ao abrir o PR, a task vai para **In review**.
 
-## 7. Feito (Definition of Done)
+## 6. Feito (Definition of Done)
 
 - [ ] Critérios de aceite atendidos
 - [ ] PR revisado, aprovado e mergeado
@@ -92,13 +82,13 @@ Uma task só entra em **To do** quando tem:
 - [ ] README ou documentação atualizados, se algo mudou para quem usa
 - [ ] Horas lançadas no Clockify
 
-## 8. Rituais
+## 7. Rituais
 
 - **Planning** (início da sprint, até 30 min): ordenar o To do e puxar só o que cabe, olhando o que fechamos nas sprints anteriores.
 - **Daily** (assíncrono ou na call das 14h15): o que fiz, o que vou puxar, o que está bloqueado.
 - **Review e retro** (fim da sprint, até 30 min): o que entregamos e o que mudar nestas regras.
 
-## 9. Quem está chegando
+## 8. Quem está chegando
 
 - Primeiras tasks com a label `good first issue`.
 - Um padrinho no time na primeira semana, para tirar dúvidas e revisar os primeiros PRs.

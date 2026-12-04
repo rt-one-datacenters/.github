@@ -27,7 +27,7 @@ Backlog → To do → In progress → In review → Done
 - **No máximo 1 task em In progress por pessoa.**
 - **No máximo 1 task atribuída em To do por pessoa**, que é a próxima que você vai pegar.
 - Exceção: **hotfix e incidente do plantão** furam o limite. Resolve o incidente e volta.
-- Task em **Bloqueado** não conta no limite. Mas o bloqueio tem que ser falado no daily, e se ninguém resolver em **2 dias úteis**, quem lidera o time precisa saber.
+- Task em **Bloqueado** não conta no limite. Mas o bloqueio tem que ser falado no daily. Se continuar travado depois de **2 dias úteis**, leve para o canal do time para alguém ajudar a destravar.
 
 ## 3. Como pegar a próxima task
 

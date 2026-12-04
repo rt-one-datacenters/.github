@@ -16,4 +16,4 @@ Closes #
 - [ ] Card movido para **In review** no RT-Tasks
 - [ ] Horas lançadas no Clockify
 
-<!-- Regras do time: https://github.com/rt-one-datacenters/.github/blob/main/CONTRIBUTING.md -->
+<!-- Regras do time: https://github.com/rt-one-datacenters/readme/blob/main/Onboarding/03-como-o-time-trabalha.md -->

@@ -90,5 +90,4 @@ Uma task só entra em **To do** quando tem:
 ## 8. Quem está chegando
 
 - Primeiras tasks com a label `good first issue`.
-- Um padrinho no time na primeira semana, para tirar dúvidas e revisar os primeiros PRs.
 - Ler este arquivo e o README do repo antes da primeira task.

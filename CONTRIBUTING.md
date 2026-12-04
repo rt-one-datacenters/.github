@@ -27,7 +27,7 @@ Backlog → To do → In progress → In review → Done
 - **No máximo 1 task em In progress por pessoa.**
 - **No máximo 1 task atribuída em To do por pessoa**, que é a próxima que você vai pegar.
 - Exceção: **hotfix e incidente do plantão** furam o limite. Resolve o incidente e volta.
-- Task em **Bloqueado** não conta no limite. Mas o bloqueio tem que ser falado no daily. Se continuar travado depois de **2 dias úteis**, leve para o canal do time para alguém ajudar a destravar.
+- Task em **Bloqueado** não conta no limite. Mas o bloqueio tem que ser **avisado no canal do time** e **registrado na task**, num comentário dizendo o que está travando e do que precisa. Se continuar travado depois de **2 dias úteis**, puxe o assunto de novo no canal para alguém ajudar a destravar.
 
 ## 3. Como pegar a próxima task
 
@@ -85,7 +85,6 @@ Uma task só entra em **To do** quando tem:
 ## 7. Rituais
 
 - **Planning** (início da sprint, até 30 min): ordenar o To do e puxar só o que cabe, olhando o que fechamos nas sprints anteriores.
-- **Daily** (assíncrono ou na call das 14h15): o que fiz, o que vou puxar, o que está bloqueado.
 - **Review e retro** (fim da sprint, até 30 min): o que entregamos e o que mudar nestas regras.
 
 ## 8. Quem está chegando

@@ -69,7 +69,9 @@ Uma task só entra em **To do** quando tem:
 ## 5. Milestones e sprints
 
 - **Sprint** = o período: o que fazemos nestas 2 semanas.
-- **Milestone** = uma entrega com objetivo e data, por exemplo "Mango Doc: atendimento ao cliente". Pode durar várias sprints.
+- **Milestone** = um objetivo de entrega, por exemplo "Mango Doc: atendimento ao cliente". Pode durar várias sprints e termina quando o objetivo é cumprido, não numa data.
+- **Data só quando existe compromisso de fora**: cliente, parceiro, evento ou pedido explícito da diretoria. Nos outros casos a milestone fica sem data, e o ritmo vem da sprint.
+- A ordem das milestones é a prioridade e é revista em toda planning.
 - Toda task tem milestone. Manutenção e rotina vão em `Contínuo`.
 - No máximo **3 a 5 milestones abertas por vez**. Mais que isso é sinal de foco espalhado.
 

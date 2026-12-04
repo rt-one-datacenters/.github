@@ -38,7 +38,9 @@ Backlog → To do → In progress → In review → Done
 
 Em geral ninguém atribui task a outra pessoa. A exceção é a task que só uma pessoa sabe fazer: aí ela é combinada no planejamento.
 
-## 4. Pronta para começar (Definition of Ready)
+## 4. Criar task e Pronta para começar (Definition of Ready)
+
+**Qualquer pessoa do time pode criar uma task.** É só usar o template de issue do repo e seguir os padrões abaixo. Se ainda falta alguma coisa da lista, a task fica em **Backlog** até ser completada.
 
 Uma task só entra em **To do** quando tem:
 

@@ -71,6 +71,7 @@ Uma task só entra em **To do** quando tem:
 - O PR diz `Closes #123` para a issue fechar no merge e o card ir para Done.
 - PR pequeno: se passa de umas 400 linhas, provavelmente dava para quebrar.
 - **Pelo menos 1 aprovação** antes do merge. Ninguém aprova o próprio PR.
+  - **Exceção, urgência:** quando é P0 ou um pedido urgente do Fernando e não dá para esperar revisão, a pessoa pode aprovar o próprio PR e fazer o merge. Antes, precisa justificar **no canal do time** e **no próprio PR**, num comentário dizendo por que não esperou revisão.
 - Ao abrir o PR, a task vai para **In review**.
 
 ## 6. Feito (Definition of Done)
